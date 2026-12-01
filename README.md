@@ -15,7 +15,7 @@
 
 💬 Ask me about anything
 
-📫 How to reach me - hpalaniyappan@gmail.com
+📫 How to reach me - hp3031@nyu.edu
 
 <h3 align="left">Connect with me:</h3>
 <a href="https://www.linkedin.com/in/hari-palaniyappan" align="left">
