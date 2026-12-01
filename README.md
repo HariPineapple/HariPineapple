@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hari</h1>
-<h3 align="center">High school student & a Co-Founder of Loclo!</h3>
+<h3 align="center">CS @ NYU</h3>
 
 <div style="display: flex; align-items: center;">
   <div>
